@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="546" viewBox="0 0 768 546">
+  <rect width="768" height="546" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="768" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="768" height="10" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="6" fill="#27c93f"/>
+  <text x="384" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, 'Courier New', monospace" font-size="12">02_progressive_electricity_billing.py — Python 3 Terminal Output</text>
+  <text x="20" y="54" fill="#58a6ff" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">$ python case_studies/02_progressive_electricity_billing.py</text>
+  <text x="20" y="90" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">========================================================================</text>
+  <text x="20" y="108" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CASE STUDY 02: PROGRESSIVE ELECTRICITY BILLING &amp; TREND ANALYSIS</text>
+  <text x="20" y="126" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">========================================================================</text>
+  <text x="20" y="162" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- MONTHLY ELECTRICITY BILL BREAKDOWN ---</text>
+  <text x="20" y="180" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Month    Units   Energy     Fixed    Surchg    Rebate    Net Bill</text>
+  <text x="20" y="198" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">------------------------------------------------------------------------</text>
+  <text x="20" y="216" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Jan      90      270.00     75.00    0.00      13.50     331.50</text>
+  <text x="20" y="234" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Feb      160     630.00     75.00    0.00      0.00      705.00</text>
+  <text x="20" y="252" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Mar      210     905.00     75.00    0.00      0.00      980.00</text>
+  <text x="20" y="270" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Apr      440     2550.00    75.00    204.00    0.00      2829.00</text>
+  <text x="20" y="288" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">May      560     3570.00    75.00    285.60    0.00      3930.60</text>
+  <text x="20" y="306" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Jun      290     1425.00    75.00    0.00      0.00      1500.00</text>
+  <text x="20" y="342" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- MONTH-OVER-MONTH COMPARISON &amp; ANOMALY DETECTION ---</text>
+  <text x="20" y="360" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Jan: Baseline month (90 units, Rs. 331.50)</text>
+  <text x="20" y="378" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Feb: 160 units (MoM: +77.8%) -&gt; UNUSUAL INCREASE (+77.8% vs Jan)</text>
+  <text x="20" y="396" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Mar: 210 units (MoM: +31.2%) -&gt; UNUSUAL INCREASE (+31.2% vs Feb)</text>
+  <text x="20" y="414" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Apr: 440 units (MoM: +109.5%) -&gt; UNUSUAL INCREASE</text>
+  <text x="20" y="432" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">May: 560 units (MoM: +27.3%) -&gt; UNUSUAL INCREASE (Above 1.4x avg)</text>
+  <text x="20" y="450" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Jun: 290 units (MoM: -48.2%) -&gt; NORMAL</text>
+  <text x="20" y="486" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Average Monthly Consumption: 291.67 units | Total Bill: Rs. 10276.10</text>
+  <text x="20" y="504" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Unusual Increase Months: Feb, Mar, Apr, May</text>
+</svg>

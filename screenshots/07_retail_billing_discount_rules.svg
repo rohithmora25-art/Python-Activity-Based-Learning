@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="438" viewBox="0 0 760 438">
+  <rect width="760" height="438" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, 'Courier New', monospace" font-size="12">07_retail_billing_discount_rules.py — Python 3 Terminal Output</text>
+  <text x="20" y="54" fill="#58a6ff" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">$ python case_studies/07_retail_billing_discount_rules.py</text>
+  <text x="20" y="90" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">==============================================================================</text>
+  <text x="20" y="108" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CASE STUDY 07: RETAIL BILLING WITH MULTIPLE DISCOUNT RULES</text>
+  <text x="20" y="126" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">==============================================================================</text>
+  <text x="20" y="162" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- ITEMIZED RETAIL INVOICE ---</text>
+  <text x="20" y="180" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Code   Item                 Cat          Qty  Base      Disc     Tax%  Tax      Total</text>
+  <text x="20" y="198" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">------------------------------------------------------------------------------</text>
+  <text x="20" y="216" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">P101   Basmati Rice 5kg     GROCERY      2    1300.00   154.76   5     57.26    1202.50</text>
+  <text x="20" y="234" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">P205   Winter Jacket        APPAREL      2    5600.00   666.67   12    592.00   5525.33</text>
+  <text x="20" y="252" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">P309   Wireless Headphones  ELECTRONICS  2    9000.00   1071.43  18    1427.14  9355.71</text>
+  <text x="20" y="270" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">P112   Olive Oil 1L         GROCERY      1    900.00    107.14   5     39.64    832.50</text>
+  <text x="20" y="288" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">------------------------------------------------------------------------------</text>
+  <text x="20" y="306" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Gross Subtotal       : Rs. 16,800.00</text>
+  <text x="20" y="324" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Threshold Rate       : 15% (Raw Discount: Rs. 2,520.00)</text>
+  <text x="20" y="342" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Concession Cap Used? : Yes (Capped at Rs. 2,000.00)</text>
+  <text x="20" y="360" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Total Discount       : -Rs. 2,000.00</text>
+  <text x="20" y="378" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Total Category Tax   : +Rs. 2,116.05</text>
+  <text x="20" y="396" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">NET PAYABLE AMOUNT   : Rs. 16,916.05</text>
+</svg>

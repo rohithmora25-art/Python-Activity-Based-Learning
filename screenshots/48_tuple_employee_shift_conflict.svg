@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="654" viewBox="0 0 760 654">
+  <rect width="760" height="654" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, 'Courier New', monospace" font-size="12">48_tuple_employee_shift_conflict.py — Python 3 Terminal Output</text>
+  <text x="20" y="54" fill="#58a6ff" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">$ python case_studies/48_tuple_employee_shift_conflict.py</text>
+  <text x="20" y="90" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CASE STUDY 48: TUPLE-BASED EMPLOYEE SHIFT CONFLICT DETECTION</text>
+  <text x="20" y="126" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- VALIDATED SHIFT SCHEDULE ---</text>
+  <text x="20" y="144" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Emp ID   Name       Day    Start    End</text>
+  <text x="20" y="162" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">----------------------------------------------</text>
+  <text x="20" y="180" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E101     Arjun      Mon    09:00    13:00</text>
+  <text x="20" y="198" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E101     Arjun      Mon    12:30    16:30</text>
+  <text x="20" y="216" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E102     Meena      Mon    08:00    12:00</text>
+  <text x="20" y="234" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E102     Meena      Mon    12:00    16:00</text>
+  <text x="20" y="252" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E103     Suresh     Wed    10:00    14:00</text>
+  <text x="20" y="270" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E103     Suresh     Wed    11:00    15:00</text>
+  <text x="20" y="288" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E103     Suresh     Wed    13:30    17:30</text>
+  <text x="20" y="324" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- DETECTED SHIFT CONFLICTS ---</text>
+  <text x="20" y="342" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Emp ID   Name       Day   Shift A       Shift B       Overlap</text>
+  <text x="20" y="360" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">----------------------------------------------------------------------</text>
+  <text x="20" y="378" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E101     Arjun      Mon   09:00-13:00   12:30-16:30   30 mins</text>
+  <text x="20" y="396" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E103     Suresh     Wed   10:00-14:00   11:00-15:00   180 mins</text>
+  <text x="20" y="414" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E103     Suresh     Wed   10:00-14:00   13:30-17:30   30 mins</text>
+  <text x="20" y="432" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">E103     Suresh     Wed   11:00-15:00   13:30-17:30   90 mins</text>
+  <text x="20" y="468" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- EMPLOYEE CONFLICT SUMMARY ---</text>
+  <text x="20" y="486" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Employees with conflicts : E101 (Arjun), E103 (Suresh)</text>
+  <text x="20" y="504" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Conflict-free employees  : E102 (Meena), E104 (Kavya)</text>
+</svg>

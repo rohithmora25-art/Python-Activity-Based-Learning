@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="690" viewBox="0 0 760 690">
+  <rect width="760" height="690" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, 'Courier New', monospace" font-size="12">27_advanced_numeric_pattern_generator.py — Python 3 Terminal Output</text>
+  <text x="20" y="54" fill="#58a6ff" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">$ python case_studies/27_advanced_numeric_pattern_generator.py</text>
+  <text x="20" y="90" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">========================================================================</text>
+  <text x="20" y="108" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CASE STUDY 27: ADVANCED NUMERIC PATTERN GENERATOR</text>
+  <text x="20" y="126" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">========================================================================</text>
+  <text x="20" y="162" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Validation Error: Dimension must be between 2 and 9 for symmetric alignment.</text>
+  <text x="20" y="198" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Validation Error: Dimension must be between 2 and 9 for symmetric alignment.</text>
+  <text x="20" y="234" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Validation Error: Dimension must be a positive integer.</text>
+  <text x="20" y="270" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">&gt;&gt;&gt; Test Input -&gt; size='4', pattern_type='1'</text>
+  <text x="20" y="306" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">[Hollow Numeric Diamond (n = 4)]</text>
+  <text x="20" y="324" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">      1</text>
+  <text x="20" y="342" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">    2   2</text>
+  <text x="20" y="360" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">  3       3</text>
+  <text x="20" y="378" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">4           4</text>
+  <text x="20" y="396" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">  3       3</text>
+  <text x="20" y="414" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">    2   2</text>
+  <text x="20" y="432" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">      1</text>
+  <text x="20" y="468" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">[Symmetric Palindromic Numeric Pyramid (n = 5)]</text>
+  <text x="20" y="504" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">        1</text>
+  <text x="20" y="522" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">      1 2 1</text>
+  <text x="20" y="540" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">    1 2 3 2 1</text>
+  <text x="20" y="558" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">  1 2 3 4 3 2 1</text>
+  <text x="20" y="576" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">1 2 3 4 5 4 3 2 1</text>
+</svg>

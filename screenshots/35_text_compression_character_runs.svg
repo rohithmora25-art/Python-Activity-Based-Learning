@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600">
+  <rect width="760" height="600" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, 'Courier New', monospace" font-size="12">35_text_compression_character_runs.py — Python 3 Terminal Output</text>
+  <text x="20" y="54" fill="#58a6ff" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">$ python case_studies/35_text_compression_character_runs.py</text>
+  <text x="20" y="90" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CASE STUDY 35: TEXT COMPRESSION USING CHARACTER RUNS (RLE)</text>
+  <text x="20" y="126" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- Input String: 'AAABBBCCDAA' ---</text>
+  <text x="20" y="144" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Original Length : 11</text>
+  <text x="20" y="162" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Encoded String  : 'A3B3C2D1A2' (Length: 10)</text>
+  <text x="20" y="180" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Space Saved     : 1 chars (+9.1%)</text>
+  <text x="20" y="198" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Verdict         : BENEFICIAL</text>
+  <text x="20" y="216" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Recommended Out : 'A3B3C2D1A2' | Round-trip Verified: True</text>
+  <text x="20" y="252" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- Input String: 'WWWWWWWWWWWWB...' (53 chars) ---</text>
+  <text x="20" y="270" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Encoded String  : 'W12B1W12B3W24B1' (Length: 15)</text>
+  <text x="20" y="288" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Space Saved     : 38 chars (+71.7%)</text>
+  <text x="20" y="306" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Verdict         : BENEFICIAL</text>
+  <text x="20" y="342" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- Input String: 'ABCDEF' --- Verdict: NOT BENEFICIAL (Original kept)</text>
+  <text x="20" y="378" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- Input String: 'AABBCC' --- Verdict: NOT BENEFICIAL (Original kept)</text>
+  <text x="20" y="414" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- Input String: '' --- Result: Empty string -&gt; Nothing to compress.</text>
+  <text x="20" y="450" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- COMPRESSION SUMMARY ---</text>
+  <text x="20" y="468" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">11         10         BENEFICIAL</text>
+  <text x="20" y="486" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">53         15         BENEFICIAL</text>
+  <text x="20" y="504" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">6          12         NOT BENEFICIAL (Original kept)</text>
+  <text x="20" y="522" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">6          6          NOT BENEFICIAL (Original kept)</text>
+  <text x="20" y="540" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">0          0          EMPTY</text>
+</svg>

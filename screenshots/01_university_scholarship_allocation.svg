@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="438" viewBox="0 0 760 438">
+  <rect width="760" height="438" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, 'Courier New', monospace" font-size="12">01_university_scholarship_allocation.py — Python 3 Terminal Output</text>
+  <text x="20" y="54" fill="#58a6ff" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">$ python case_studies/01_university_scholarship_allocation.py</text>
+  <text x="20" y="72" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13"></text>
+  <text x="20" y="90" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">========================================================================</text>
+  <text x="20" y="108" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CASE STUDY 01: UNIVERSITY SCHOLARSHIP ALLOCATION SYSTEM</text>
+  <text x="20" y="126" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">========================================================================</text>
+  <text x="20" y="144" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Select mode (1 = Built-in Test Data, 2 = Custom Input) [1]: </text>
+  <text x="20" y="162" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- ELIGIBLE APPLICANTS (RANKED) ---</text>
+  <text x="20" y="180" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Rank  ID       Name             Agg%    Math   Att%    Income     Award</text>
+  <text x="20" y="198" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">------------------------------------------------------------------------</text>
+  <text x="20" y="216" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">1     APP102   Diya Nair        90.00   95     88.0    260000     Full Merit (100%)</text>
+  <text x="20" y="234" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">2     APP104   Sneha Iyer       90.00   92     94.0    240000     Full Merit (100%)</text>
+  <text x="20" y="252" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">3     APP101   Aarav Sharma     90.00   92     91.5    220000     Half Merit (50%)</text>
+  <text x="20" y="270" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">4     APP107   Vikram Das       81.00   82     85.0    195000     Half Merit (50%)</text>
+  <text x="20" y="288" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13"></text>
+  <text x="20" y="306" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- INELIGIBLE / REJECTED APPLICANTS ---</text>
+  <text x="20" y="324" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">- APP103 (Rohan Verma, Agg: 75.00%): Subject mark 46 &lt; 50</text>
+  <text x="20" y="342" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">- APP105 (Kabir Patel, Agg: 77.00%): Attendance 76.0% &lt; 80.0%</text>
+  <text x="20" y="360" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">- APP106 (Meera Krishnan, Agg: 86.00%): Income 410000 &gt; 350000</text>
+  <text x="20" y="378" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13"></text>
+  <text x="20" y="396" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Summary: Total = 7 | Eligible = 4 | Rejected = 3</text>
+</svg>

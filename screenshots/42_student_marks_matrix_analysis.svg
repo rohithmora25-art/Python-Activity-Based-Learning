@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="636" viewBox="0 0 760 636">
+  <rect width="760" height="636" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="760" height="34" rx="10" fill="#161b22"/>
+  <rect y="24" width="760" height="10" fill="#161b22"/>
+  <circle cx="18" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="38" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="6" fill="#27c93f"/>
+  <text x="380" y="21" text-anchor="middle" fill="#8b949e" font-family="Consolas, 'Courier New', monospace" font-size="12">42_student_marks_matrix_analysis.py — Python 3 Terminal Output</text>
+  <text x="20" y="54" fill="#58a6ff" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">$ python case_studies/42_student_marks_matrix_analysis.py</text>
+  <text x="20" y="90" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CASE STUDY 42: STUDENT MARKS MATRIX ANALYSIS</text>
+  <text x="20" y="126" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- ROW-WISE STUDENT STATISTICS ---</text>
+  <text x="20" y="144" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">ID     Name       Total   Avg%     Min   Max   Status</text>
+  <text x="20" y="162" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">----------------------------------------------------------------------------</text>
+  <text x="20" y="180" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">S101   Aarav      397     79.40    58    95    PASS</text>
+  <text x="20" y="198" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">S102   Bhavna     375     75.00    54    90    PASS</text>
+  <text x="20" y="216" fill="#ff7b72" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">S103   Chetan     243     48.60    35    60    FAIL</text>
+  <text x="20" y="234" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">S104   Divya      405     81.00    61    94    PASS</text>
+  <text x="20" y="252" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">S105   Esha       343     68.60    52    82    PASS</text>
+  <text x="20" y="270" fill="#7ee787" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">S106   Farhan     371     74.20    59    88    PASS</text>
+  <text x="20" y="306" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- COLUMN-WISE SUBJECT STATISTICS ---</text>
+  <text x="20" y="324" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Math       476      79.33     45     94     OK</text>
+  <text x="20" y="342" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Physics    359      59.83     35     71     LOW AVERAGE (&lt; 65)</text>
+  <text x="20" y="360" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">Chem       332      55.33     48     61     LOW AVERAGE (&lt; 65)</text>
+  <text x="20" y="378" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">CS         508      84.67     60     95     OK</text>
+  <text x="20" y="396" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">English    459      76.50     55     86     OK</text>
+  <text x="20" y="432" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- TOP PERFORMERS ---</text>
+  <text x="20" y="450" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">- S104 Divya: Total = 405, Average = 81.00%</text>
+  <text x="20" y="486" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">--- SUBJECTS WITH LOW AVERAGE PERFORMANCE ---</text>
+  <text x="20" y="504" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">- Physics: 59.83% (needs academic intervention)</text>
+  <text x="20" y="522" fill="#e6edf3" xml:space="preserve" font-family="Consolas, 'Courier New', monospace" font-size="13">- Chem: 55.33% (needs academic intervention)</text>
+</svg>
